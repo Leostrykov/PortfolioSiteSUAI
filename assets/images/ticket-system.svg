@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-labelledby="title desc">
+  <title id="title">Иллюстрация системы билетов</title>
+  <desc id="desc">Схематичный билет с QR-кодом на тёмном фоне</desc>
+  <rect width="800" height="500" fill="#171717"/>
+  <path d="M120 110h560v280H120z" fill="#202020" stroke="#d7ff36" stroke-width="3" stroke-dasharray="10 9"/>
+  <path d="M550 110v280" stroke="#d7ff36" stroke-width="2" stroke-dasharray="7 8"/>
+  <text x="160" y="175" fill="#d7ff36" font-family="Arial,sans-serif" font-size="22" font-weight="700" letter-spacing="5">TICKET SYSTEM</text>
+  <text x="155" y="320" fill="#f2f0e9" font-family="Arial,sans-serif" font-size="118" font-weight="700">04</text>
+  <g fill="#f2f0e9">
+    <path d="M590 155h58v58h-58zm10 10v38h38v-38zM665 155h-10v10h10zm-75 75h20v10h-10v10h-10zm30 0h10v10h-10zm20 0h30v10h-10v10h-10v10h-10zm-50 25h10v10h-10zm20 0h20v10h-10v10h-10zm30 0h10v10h10v10h-20zm-60 25h20v10h-20zm30 0h10v10h-10zm20 0h30v10h-10v10h-20zm-20 20h10v10h-10zm30 0h10v10h-10z"/>
+  </g>
+  <text x="160" y="365" fill="#99998f" font-family="Arial,sans-serif" font-size="14" letter-spacing="3">PYTHON / SQLITE</text>
+</svg>
